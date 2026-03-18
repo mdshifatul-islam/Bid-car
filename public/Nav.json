@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Home",
+    "path": "/"
+  },
+  {
+    "name": "Browse Cars",
+    "path": "/cars",
+    "submenu": [
+      {
+        "name": "All Cars",
+        "path": "/cars/all"
+      },
+      {
+        "name": "Live Auctions",
+        "path": "/cars/live-auctions"
+      },
+      {
+        "name": "Ending Soon",
+        "path": "/cars/ending-soon"
+      },
+      {
+        "name": "Newly Listed",
+        "path": "/cars/new"
+      }
+    ]
+  },
+  {
+    "name": "Sell Your Car",
+    "path": "/sell"
+  },
+  {
+    "name": "How It Works",
+    "path": "/how-it-works"
+  },
+  {
+    "name": "Auctions",
+    "path": "/auctions",
+    "submenu": [
+      {
+        "name": "Current Auctions",
+        "path": "/auctions/current"
+      },
+      {
+        "name": "Upcoming Auctions",
+        "path": "/auctions/upcoming"
+      },
+      {
+        "name": "Past Results",
+        "path": "/auctions/past"
+      }
+    ]
+  },
+  {
+    "name": "About Us",
+    "path": "/about"
+  }
+]

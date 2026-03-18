@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+.banner-section{
+    padding: 200px 0;
+    background: url('https://en.drivar.de/wp-content/uploads/2025/05/Rolls-Royce-La-Rose-Noire-Droptail.png') center no-repeat;
+    background-size: cover;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+.banner-section::after{
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: #000000b0;
+    z-index: -1;
+}
+.banner-section h1{
+    font-family: "Bebas Neue", sans-serif;
+}
+.banner-section button{
+    font-family: "Bebas Neue", sans-serif;
+    padding: 25px 30px;
+}

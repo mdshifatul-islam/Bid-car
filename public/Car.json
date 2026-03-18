@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "carModel": "Civic 2020",
+    "brandName": "Honda",
+    "bidStartingPrice": 1800000,
+    "currentBid": 2050000,
+    "timeLeft": "2 days",
+    "image": "https://www.autoblog.com/.image/w_3840,q_auto:good,c_limit/MjA5MTIyODMwNTk0NjE1MTQw/2020%2520Honda%2520Civic%2520Sedan%2520Touring.jpg?arena_f_auto"
+  },
+  {
+    "id": 2,
+    "carModel": "Corolla 2019",
+    "brandName": "Toyota",
+    "bidStartingPrice": 1700000,
+    "currentBid": 1950000,
+    "timeLeft": "1 day",
+    "image": "https://thedrivehead.com/wp-content/uploads/2023/09/corolla-wt-25-scaled.jpg"
+  },
+  {
+    "id": 3,
+    "carModel": "Model 3",
+    "brandName": "Tesla",
+    "bidStartingPrice": 4500000,
+    "currentBid": 4800000,
+    "timeLeft": "3 days",
+    "image": "https://hips.hearstapps.com/mtg-prod/67b6571b66bfb80008473954/1-2025-tesla-model-3-front-view.jpg"
+  },
+  {
+    "id": 4,
+    "carModel": "Mustang 2021",
+    "brandName": "Ford",
+    "bidStartingPrice": 5200000,
+    "currentBid": 5600000,
+    "timeLeft": "5 days",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/2021-ford-mustang-mach-1-109-1592231891.jpg?crop=0.822xw:0.695xh;0.141xw,0.192xh&resize=2048:*"
+  },
+  {
+    "id": 5,
+    "carModel": "A4 2018",
+    "brandName": "Audi",
+    "bidStartingPrice": 3200000,
+    "currentBid": 3500000,
+    "timeLeft": "4 days",
+    "image": "https://www.cnet.com/a/img/resize/dda39600396c7cd4832997011acb234f6dd0792e/hub/2018/07/24/763e5798-4267-41ff-abe8-42155f8fc910/audi-a4-quattro-2018-social.jpg?auto=webp&fit=crop&height=900&width=1200"
+  },
+  {
+    "id": 6,
+    "carModel": "X5 2019",
+    "brandName": "BMW",
+    "bidStartingPrice": 6500000,
+    "currentBid": 6900000,
+    "timeLeft": "2 days",
+    "image": "https://gtspirit.com/wp-content/uploads/2018/06/BMW-X5-8-1068x722.jpg"
+  },
+  {
+    "id": 7,
+    "carModel": "C-Class 2018",
+    "brandName": "Mercedes-Benz",
+    "bidStartingPrice": 4800000,
+    "currentBid": 5100000,
+    "timeLeft": "3 days",
+    "image": "https://imgd.aeplcdn.com/1280x720/cw/ec/36152/MercedesBenz-CClass-Exterior-136715.jpg?wm=0"
+  },
+  {
+    "id": 8,
+    "carModel": "Land Cruiser 2020",
+    "brandName": "Toyota",
+    "bidStartingPrice": 9000000,
+    "currentBid": 9500000,
+    "timeLeft": "6 days",
+    "image": "https://images.cdn.autocar.co.uk/sites/autocar.co.uk/files/styles/gallery_slide/public/images/car-reviews/first-drives/legacy/toyota_land_cruiser_26-scaled.jpg?itok=6-0Zbo3E"
+  },
+  {
+    "id": 9,
+    "carModel": "CX-5 2021",
+    "brandName": "Mazda",
+    "bidStartingPrice": 2800000,
+    "currentBid": 3100000,
+    "timeLeft": "2 days",
+    "image": "https://di-uploads-pod30.dealerinspire.com/smailmazda/uploads/2021/09/2021-CX-5_06-1.jpg"
+  },
+  {
+    "id": 10,
+    "carModel": "Elantra 2020",
+    "brandName": "Hyundai",
+    "bidStartingPrice": 2200000,
+    "currentBid": 2450000,
+    "timeLeft": "1 day",
+    "image": "https://imgcdn.zigwheels.com.bd/medium/gallery/exterior/5/26/hyundai-elantra-77235.jpg"
+  }
+]
